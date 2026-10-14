@@ -8,6 +8,7 @@
 * [Advanced Setup](getting-started/advanced-setup/README.md)
   * [iOS (iPhone and iPad) Setup Guide](getting-started/advanced-setup/ios-iphone-and-ipad-setup-guide/README.md)
     * [Happ](getting-started/advanced-setup/ios-iphone-and-ipad-setup-guide/happ.md)
+    * [Clash Mi](getting-started/advanced-setup/ios-iphone-and-ipad-setup-guide/clash-mi.md)
     * [Shadowrocket](getting-started/advanced-setup/ios-iphone-and-ipad-setup-guide/shadowrocket.md)
     * [Guide: Switch Apple account](getting-started/advanced-setup/ios-iphone-and-ipad-setup-guide/guide-switch-apple-account.md)
     * [Shadowrocket Old](getting-started/advanced-setup/ios-iphone-and-ipad-setup-guide/shadowrocket-old/README.md)
