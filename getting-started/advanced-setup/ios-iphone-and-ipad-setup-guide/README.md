@@ -9,6 +9,10 @@ icon: apple
 [happ.md](happ.md)
 {% endcontent-ref %}
 
+{% content-ref url="clash-mi.md" %}
+[clash-mi.md](clash-mi.md)
+{% endcontent-ref %}
+
 {% content-ref url="shadowrocket.md" %}
 [shadowrocket.md](shadowrocket.md)
 {% endcontent-ref %}
