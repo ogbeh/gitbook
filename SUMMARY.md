@@ -36,6 +36,7 @@
   * [Mac OS Setup Guide](getting-started/advanced-setup/mac-os-setup-guide/README.md)
     * [(Recommended) Cone App - Mac](getting-started/advanced-setup/mac-os-setup-guide/recommended-cone-app-mac.md)
     * [FlClash for Mac](getting-started/advanced-setup/mac-os-setup-guide/flclash-for-mac.md)
+    * [Mihomo Party for Mac](getting-started/advanced-setup/mac-os-setup-guide/mihomo-party-for-mac.md)
     * [Clash X for Mac](getting-started/advanced-setup/mac-os-setup-guide/clash-x-for-mac.md)
     * [FLClash for Mac EDIT](getting-started/advanced-setup/mac-os-setup-guide/flclash-for-mac-edit.md)
     * [Clash X for Mac](getting-started/advanced-setup/mac-os-setup-guide/clash-x-for-mac-1.md)

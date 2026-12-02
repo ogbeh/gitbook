@@ -10,13 +10,13 @@ If you have trouble setting up, Please contact customer care on Telegram [Click 
 
 Download and install the Mihomo Party app on your system using any of the links below &#x20;
 
-[**Download Link 1**](https://dls.coneapp.top/cone_apps/windows/client%20apps/clash-party-win7-2.0.5-x64-setup.exe)
+##### Windows10/11：
 
-{% hint style="warning" %}
-If you are using 32-bit Windows, then use the link below
-{% endhint %}
+* Installer：[64 bit](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-x64-setup.exe) | [32 bit](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-ia32-setup.exe) | [ARM64](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-arm64-setup.exe)
 
-[**Click here to download Mihomo Party for WIndows 32-bit**](https://dls.coneapp.top/cone_apps/windows/client%20apps/clash-party-win7-2.0.5-ia32-setup.exe)
+##### Windows7/8：
+
+* Installer：[64 bit](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-win7-2.0.5-x64-setup.exe) | [32 bit](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-win7-2.0.5-ia32-setup.exe)
 
 ***
 
