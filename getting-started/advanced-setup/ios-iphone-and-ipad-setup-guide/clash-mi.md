@@ -8,7 +8,7 @@ icon: shield-cat
 Please download the Happ app before proceeding, If you can't, please contact customer care on Telegram [Click here to connect to Customer care Telegram](https://t.me/conesupport)
 {% endhint %}
 
-## Step 1: Download Happ for iOS
+## Step 1: Download Clash Mi for iOS
 
 <table data-view="cards"><thead><tr><th align="center"></th></tr></thead><tbody><tr><td align="center"><a href="https://apps.apple.com/us/app/clash-mi/id6744321968">Download Clash Mi</a></td></tr></tbody></table>
 

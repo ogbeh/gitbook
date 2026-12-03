@@ -10,9 +10,7 @@ If you have trouble setting up, Please contact customer care on Telegram [Click 
 
 1. Download and install the FLClash app on your Android device using the link(s) below.
 
-[**Download Link 1**](https://appdl.coneapp.top/soft/android/flclash/new/flclash-arm64.apk)
-
-[**Alternate Download Link**](https://www.mediafire.com/file/dswbntvgwc0dswv/FlClash-0.8.89-android-arm64-v8a.apk/file)
+[**Download Link 1**](https://github.com/chen08209/FlClash/releases/download/v0.9.5/FlClash-0.9.5-android-arm64.apk)
 
 {% hint style="warning" %}
 **NOTE: Please use the alternate download link if Download Link 1 does not work**
@@ -25,9 +23,9 @@ If you have trouble setting up, Please contact customer care on Telegram [Click 
 ### Manual import
 
 1. [Click me to login your account dashboard ](https://my.coneaccount.com/)
-2. Scroll to the _Quick Import_ section _and &#x74;_&#x61;p on _Copy_ to copy your subscription URL
+2. Scroll to the _Quick Import_ section _and &#x74;_&#x61;p on _**Copy Link**_ to copy your subscription URL
 
-<figure><img src="../../../.gitbook/assets/Weixin Image_20250113135432.png" alt="" width="375"><figcaption><p>Copy Subscription Link</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/8b23a74bb4d42e10ed15d01f156325eb.png" alt="" width="375"><figcaption><p>Copy Subscription Link</p></figcaption></figure>
 
 3. Open the FLClash app, tap on _Profiles_  >  ➕  >  **URL** Obtain profile through URL
 

@@ -14,11 +14,9 @@ If you have trouble setting up, Please contact customer care on Telegram [Click 
 
 Download the Cone app on your Android phone using the link(s) below.
 
-[**Download Link 1**](https://appdl.coneapp.top/soft/android/cone/new/cone_android.apk)
+<table data-view="cards"><thead><tr><th></th></tr></thead><tbody><tr><td><a href="https://coneapp.net/"><strong>Download Link</strong></a></td></tr></tbody></table>
 
-[**Alternate Download Link**](https://www.mediafire.com/file/ak3ivj366m2lz3m/cone_android.apk/file)
-
-Once the download is finished, install the _ConeSetup.apk_ on your Android device.
+Once the download is finished, install the setup _apk_ on your Android device.
 
 ## Step 2: Connect
 
@@ -29,7 +27,5 @@ Once the download is finished, install the _ConeSetup.apk_ on your Android devic
 
 1. Tap on _Select Location_
 2. Tap on any server to select it.
-
-<figure><img src="../../../.gitbook/assets/image (21).png" alt="" width="563"><figcaption></figcaption></figure>
 
 ***

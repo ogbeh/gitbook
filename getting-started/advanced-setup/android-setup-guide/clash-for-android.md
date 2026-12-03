@@ -10,9 +10,7 @@ If you have trouble setting up, Please contact customer care on Telegram [Click 
 
 1. Download and install the Clash app on your Android device using the link(s) below.
 
-[**Download Link 1**](https://appdl.coneapp.top/soft/android/cfa/new/cmfa-universal.apk)
-
-[**Alternate Download Link**](https://www.mediafire.com/file/hvjfyyal9mri25b/cmfa-2.11.17-meta-universal-release.apk/file)
+[**Download Link 1**](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.37/cmfa-2.11.37-meta-arm64-v8a-release.apk)
 
 {% hint style="warning" %}
 NOTE: Please use the alternate download link if Download Link 1 does not work
@@ -24,10 +22,10 @@ NOTE: Please use the alternate download link if Download Link 1 does not work
 
 ### Manual import
 
-1. Head to your [Dashboard](https://my.coneaccount.com/)
-2. Scroll to the _Quick Import_ section _and &#x74;_&#x61;p on _Copy_&#x20;
+1. [Click me to login your account dashboard ](https://my.coneaccount.com/)
+2. Scroll to the _Quick Import_ section _and &#x74;_&#x61;p on _**Copy Link**_ to copy your subscription URL
 
-<figure><img src="../../../.gitbook/assets/Weixin Image_20250113135432.png" alt="" width="375"><figcaption><p>Copy Subscription Link</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/8b23a74bb4d42e10ed15d01f156325eb.png" alt="" width="375"><figcaption><p>Copy Subscription Link</p></figcaption></figure>
 
 3. Open the Clash app, tap on _Profiles_  >  ➕  >  **URL** Import from URL
 
